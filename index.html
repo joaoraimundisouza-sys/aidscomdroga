@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorando a Inteligência Artificial</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 0 20px;
+      border-bottom: 1px solid #334155;
+      margin-bottom: 30px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.1rem;
+    }
+
+    .badge {
+      background-color: #0284c7;
+      color: #fff;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    section {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 25px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    section h2 {
+      color: #f8fafc;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+      border-left: 4px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    p {
+      color: #cbd5e1;
+      margin-bottom: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .card {
+      background-color: #0f172a;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    ul {
+      margin-left: 20px;
+      color: #cbd5e1;
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    .vote-box {
+      text-align: center;
+      background-color: #1e293b;
+      border: 1px solid #38bdf8;
+      border-radius: 12px;
+      padding: 30px;
+      margin-top: 30px;
+    }
+
+    .vote-box h3 {
+      margin-bottom: 15px;
+    }
+
+    .vote-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: #334155;
+      color: #f8fafc;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #475569;
+      transform: translateY(-2px);
+    }
+
+    .btn-like.active {
+      background-color: #16a34a;
+    }
+
+    .btn-dislike.active {
+      background-color: #dc2626;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <span class="badge">Tecnologia & Futuro</span>
+      <h1>Guia Completo da Inteligência Artificial</h1>
+      <p>Entenda como algoritmos e dados estão moldando a nova era digital.</p>
+    </header>
+
+    <section>
+      <h2>O que é Inteligência Artificial?</h2>
+      <p>
+        A Inteligência Artificial (IA) é um campo da ciência da computação dedicado a criar sistemas capazes de realizar tarefas que normalmente exigiriam inteligência humana. Isso inclui desde reconhecer padrões de voz e imagens até tomar decisões complexas baseadas em grandes volumes de dados.
+      </p>
+    </section>
+
+    <section>
+      <h2>Principais Ramos da IA</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Machine Learning</h3>
+          <p>Sistemas que aprendem e melhoram seu desempenho sozinhos a partir de dados históricos.</p>
+        </div>
+        <div class="card">
+          <h3>Deep Learning</h3>
+          <p>Redes neurais profundas inspiradas no cérebro humano para processar dados complexos.</p>
+        </div>
+        <div class="card">
+          <h3>Processamento de Linguagem Natural</h3>
+          <p>Permite que computadores compreendam e gerem textos na linguagem humana natural.</p>
+        </div>
+        <div class="card">
+          <h3>Visão Computacional</h3>
+          <p>Capacidade do computador de "enxergar" e interpretar imagens ou vídeos digitais.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Aplicações no Dia a Dia</h2>
+      <ul>
+        <li><strong>Assistentes Virtuais:</strong> Reconhecimento de voz em tempo real em smartphones e caixas de som inteligentes.</li>
+        <li><strong>Sistemas de Recomendação:</strong> Sugestões personalizadas em plataformas de streaming e lojas virtuais.</li>
+        <li><strong>Medicina:</strong> Auxílio no diagnóstico precoce de doenças por meio de análise avançada de exames de imagem.</li>
+        <li><strong>Automação Industrial:</strong> Robôs autônomos e otimização de rotas em logística.</li>
+      </ul>
+    </section>
+
+    <div class="vote-box">
+      <h3>Esse artigo foi útil para você?</h3>
+      <div class="vote-buttons">
+        <button class="btn btn-like" id="likeBtn" onclick="toggleVote('like')">
+          👍 Gostei (<span id="likeCount">142</span>)
+        </button>
+        <button class="btn btn-dislike" id="dislikeBtn" onclick="toggleVote('dislike')">
+          👎 Não Gostei (<span id="dislikeCount">8</span>)
+        </button>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Portal da IA — Criado com HTML, CSS e JavaScript.</p>
+    </footer>
+  </div>
+
+  <script>
+    let likes = 142;
+    let dislikes = 8;
+    let userVote = null;
+
+    function toggleVote(type) {
+      const likeBtn = document.getElementById('likeBtn');
+      const dislikeBtn = document.getElementById('dislikeBtn');
+
+      if (type === 'like') {
+        if (userVote === 'like') {
+          likes--;
+          userVote = null;
+          likeBtn.classList.remove('active');
+        } else {
+          likes++;
+          likeBtn.classList.add('active');
+          if (userVote === 'dislike') {
+            dislikes--;
+            dislikeBtn.classList.remove('active');
+          }
+          userVote = 'like';
+        }
+      } else if (type === 'dislike') {
+        if (userVote === 'dislike') {
+          dislikes--;
+          userVote = null;
+          dislikeBtn.classList.remove('active');
+        } else {
+          dislikes++;
+          dislikeBtn.classList.add('active');
+          if (userVote === 'like') {
+            likes--;
+            likeBtn.classList.remove('active');
+          }
+          userVote = 'dislike';
+        }
+      }
+
+      document.getElementById('likeCount').innerText = likes;
+      document.getElementById('dislikeCount').innerText = dislikes;
+    }
+  </script>
+
+</body>
+</html>
